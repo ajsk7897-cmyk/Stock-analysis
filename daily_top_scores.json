@@ -1,83 +1,83 @@
 {
-    "date": "2026-11-30 22:12",
+    "date": "2026-12-03 11:08",
     "kospi_avg": 10.0,
     "kosdaq_avg": 10.0,
     "kospi_top_10": [
         {
-            "Code": "138040",
-            "Name": "메리츠금융지주",
+            "Code": "138930",
+            "Name": "BNK금융지주",
             "Market": "KOSPI",
             "Score": 7.5,
             "Sentiment": "AI 분석 꺼짐",
             "Momentum": "DART 연동 실패"
         },
         {
-            "Code": "000810",
-            "Name": "삼성화재",
+            "Code": "097950",
+            "Name": "CJ제일제당",
             "Market": "KOSPI",
             "Score": 7.5,
             "Sentiment": "AI 분석 꺼짐",
             "Momentum": "DART 연동 실패"
         },
         {
-            "Code": "009150",
-            "Name": "삼성전기",
+            "Code": "079160",
+            "Name": "CJ CGV",
             "Market": "KOSPI",
             "Score": 7.5,
             "Sentiment": "AI 분석 꺼짐",
             "Momentum": "DART 연동 실패"
         },
         {
-            "Code": "011200",
-            "Name": "HMM",
+            "Code": "00104K",
+            "Name": "CJ4우(전환)",
             "Market": "KOSPI",
             "Score": 7.5,
             "Sentiment": "AI 분석 꺼짐",
             "Momentum": "DART 연동 실패"
         },
         {
-            "Code": "180640",
-            "Name": "한진칼",
+            "Code": "006840",
+            "Name": "AK홀딩스",
             "Market": "KOSPI",
             "Score": 7.5,
             "Sentiment": "AI 분석 꺼짐",
             "Momentum": "DART 연동 실패"
         },
         {
-            "Code": "034020",
-            "Name": "두산에너빌리티",
+            "Code": "000480",
+            "Name": "CR홀딩스",
             "Market": "KOSPI",
             "Score": 7.5,
             "Sentiment": "AI 분석 꺼짐",
             "Momentum": "DART 연동 실패"
         },
         {
-            "Code": "032830",
-            "Name": "삼성생명",
+            "Code": "027410",
+            "Name": "BGF",
             "Market": "KOSPI",
             "Score": 7.5,
             "Sentiment": "AI 분석 꺼짐",
             "Momentum": "DART 연동 실패"
         },
         {
-            "Code": "005935",
-            "Name": "삼성전자우",
+            "Code": "001040",
+            "Name": "CJ",
             "Market": "KOSPI",
             "Score": 7.5,
             "Sentiment": "AI 분석 꺼짐",
             "Momentum": "DART 연동 실패"
         },
         {
-            "Code": "329180",
-            "Name": "HD현대중공업",
+            "Code": "097955",
+            "Name": "CJ제일제당 우",
             "Market": "KOSPI",
             "Score": 7.5,
             "Sentiment": "AI 분석 꺼짐",
             "Momentum": "DART 연동 실패"
         },
         {
-            "Code": "086790",
-            "Name": "하나금융지주",
+            "Code": "282330",
+            "Name": "BGF리테일",
             "Market": "KOSPI",
             "Score": 7.5,
             "Sentiment": "AI 분석 꺼짐",
@@ -86,16 +86,80 @@
     ],
     "kosdaq_top_10": [
         {
-            "Code": "196170",
-            "Name": "알테오젠",
+            "Code": "211270",
+            "Name": "AP위성",
+            "Market": "KOSDAQ",
+            "Score": 7.5,
+            "Sentiment": "AI 분석 꺼짐",
+            "Momentum": "DART 연동 실패"
+        },
+        {
+            "Code": "126600",
+            "Name": "BGF에코머티리얼즈",
+            "Market": "KOSDAQ",
+            "Score": 7.5,
+            "Sentiment": "AI 분석 꺼짐",
+            "Momentum": "DART 연동 실패"
+        },
+        {
+            "Code": "058820",
+            "Name": "CMG제약",
+            "Market": "KOSDAQ",
+            "Score": 7.5,
+            "Sentiment": "AI 분석 꺼짐",
+            "Momentum": "DART 연동 실패"
+        },
+        {
+            "Code": "265520",
+            "Name": "AP시스템",
+            "Market": "KOSDAQ",
+            "Score": 7.5,
+            "Sentiment": "AI 분석 꺼짐",
+            "Momentum": "DART 연동 실패"
+        },
+        {
+            "Code": "056730",
+            "Name": "CNT85",
+            "Market": "KOSDAQ",
+            "Score": 7.5,
+            "Sentiment": "AI 분석 꺼짐",
+            "Momentum": "DART 연동 실패"
+        },
+        {
+            "Code": "060310",
+            "Name": "3S",
+            "Market": "KOSDAQ",
+            "Score": 7.5,
+            "Sentiment": "AI 분석 꺼짐",
+            "Momentum": "DART 연동 실패"
+        },
+        {
+            "Code": "083660",
+            "Name": "CSA 코스믹",
+            "Market": "KOSDAQ",
+            "Score": 7.5,
+            "Sentiment": "AI 분석 꺼짐",
+            "Momentum": "DART 연동 실패"
+        },
+        {
+            "Code": "054620",
+            "Name": "APS",
+            "Market": "KOSDAQ",
+            "Score": 7.5,
+            "Sentiment": "AI 분석 꺼짐",
+            "Momentum": "DART 연동 실패"
+        },
+        {
+            "Code": "035760",
+            "Name": "CJ ENM",
             "Market": "KOSDAQ GLOBAL",
             "Score": 7.5,
             "Sentiment": "AI 분석 꺼짐",
             "Momentum": "DART 연동 실패"
         },
         {
-            "Code": "277810",
-            "Name": "레인보우로보틱스",
+            "Code": "079810",
+            "Name": "APS이노베이션",
             "Market": "KOSDAQ",
             "Score": 7.5,
             "Sentiment": "AI 분석 꺼짐",
